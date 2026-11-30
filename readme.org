@@ -4,6 +4,7 @@
   - context-menu-mode t
   - delete-selection-mode t
   - display-line-numbers 'relative
+  - fido-vertical-mode t
   - isearch-lazy-count t
   - pixel-scroll-precision-mode t
   - repeat-mode t
