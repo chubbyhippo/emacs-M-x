@@ -1,6 +1,7 @@
 * M-x lists
 
 - customize
+  - context-menu-mode t
   - delete-selection-mode t
   - display-line-numbers 'relative
   - isearch-lazy-count t
