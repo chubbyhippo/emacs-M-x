@@ -6,4 +6,5 @@
   - ring-bell-function 'ignore
   - savehist-mode t
   - select-active-regions nil (wsl only)
+  - which-key-mode t
 - customize-face
