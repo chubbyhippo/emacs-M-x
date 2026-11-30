@@ -4,6 +4,7 @@
   - delete-selection-mode t
   - display-line-numbers 'relative
   - isearch-lazy-count t
+  - pixel-scroll-precision-mode t
   - ring-bell-function 'ignore
   - savehist-mode t
   - select-active-regions nil (wsl only)
