@@ -5,5 +5,5 @@
   - isearch-lazy-count t
   - ring-bell-function 'ignore
   - savehist-mode t
-  - select-active-regions nil
+  - select-active-regions nil (wsl only)
 - customize-face
