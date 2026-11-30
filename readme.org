@@ -5,6 +5,7 @@
   - delete-selection-mode t
   - display-line-numbers 'relative
   - fido-vertical-mode t
+  - icomplete-in-buffer t
   - isearch-lazy-count t
   - pixel-scroll-precision-mode t
   - repeat-mode t
