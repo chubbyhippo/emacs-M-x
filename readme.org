@@ -12,6 +12,7 @@
   - recentf-mode t
   - repeat-mode t
   - ring-bell-function 'ignore
+  - save-place-mode t
   - savehist-mode t
   - select-active-regions nil (wsl only)
   - which-key-mode t
