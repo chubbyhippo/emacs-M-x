@@ -7,6 +7,7 @@
   - display-line-numbers 'relative
   - fido-vertical-mode t
   - global-auto-revert-mode t
+  - global-auto-revert-non-file-buffers t
   - icomplete-in-buffer t
   - isearch-lazy-count t
   - pixel-scroll-precision-mode t
