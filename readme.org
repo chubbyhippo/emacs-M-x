@@ -22,4 +22,6 @@
   - use-short-answers t
   - which-key-mode t
 - customize-face
+- customize-set-value
+
 - menu-set-font
