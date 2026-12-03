@@ -1,7 +1,6 @@
 * M-x lists
 
 - customize
-  - bookmark-save-flag t
   - context-menu-mode t
   - delete-selection-mode t
   - display-line-numbers 'relative
@@ -23,5 +22,5 @@
   - which-key-mode t
 - customize-face
 - customize-set-value
-
+  - bookmark-save-flag t
 - menu-set-font
