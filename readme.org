@@ -17,5 +17,6 @@
   - save-place-mode t
   - savehist-mode t
   - select-active-regions nil (fix copy/paste on wsl only)
+  - use-short-answers t
   - which-key-mode t
 - customize-face
