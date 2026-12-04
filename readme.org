@@ -25,4 +25,4 @@
   - windmove-mode t
   - windmove-swap-states-default-keybindings '([ignore] control shift)
 - M-x customize-face
-- menu-set-font
+- M-x menu-set-font
