@@ -24,5 +24,6 @@
   - windmove-mode t
   - windmove-swap-states-default-keybindings '([ignore] control shift)
 - M-x customize-face
-  - bookmark-save-flag t (describe-variable (C-h v) bookmark-save-flag > customize)
+- M-x describe-variable (C-h v) > customize
+  - bookmark-save-flag t
 - M-x menu-set-font
