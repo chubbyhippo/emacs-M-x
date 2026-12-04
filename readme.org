@@ -21,6 +21,7 @@
   - select-active-regions nil (fix copy/paste on wsl only)
   - use-short-answers t
   - which-key-mode t
+  - windmove-default-keybindings '([ignore] shift)
   - windmove-mode t
 - customize-face
 - menu-set-font
