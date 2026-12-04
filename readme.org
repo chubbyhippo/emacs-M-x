@@ -1,7 +1,7 @@
 * M-x lists
 
 - M-x customize
-  - bookmark-save-flag t
+  - bookmark-save-flag t (describe-variable (C-h v) bookmark-save-flag > customize)
   - context-menu-mode t
   - delete-selection-mode t
   - display-line-numbers 'relative
