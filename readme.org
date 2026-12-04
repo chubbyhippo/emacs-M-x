@@ -25,4 +25,5 @@
   - windmove-mode t
   - windmove-swap-states-default-keybindings '([ignore] control shift)
 - customize-face
+- eglot
 - menu-set-font
