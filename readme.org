@@ -1,6 +1,6 @@
 * M-x lists
 
-- customize
+- M-x customize
   - bookmark-save-flag t
   - context-menu-mode t
   - delete-selection-mode t
