@@ -1,7 +1,6 @@
 * M-x lists
 
 - M-x customize
-  - bookmark-save-flag t (describe-variable (C-h v) bookmark-save-flag > customize)
   - context-menu-mode t
   - delete-selection-mode t
   - display-line-numbers 'relative
@@ -25,4 +24,5 @@
   - windmove-mode t
   - windmove-swap-states-default-keybindings '([ignore] control shift)
 - M-x customize-face
+  - bookmark-save-flag t (describe-variable (C-h v) bookmark-save-flag > customize)
 - M-x menu-set-font
