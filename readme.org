@@ -11,6 +11,7 @@
   - global-auto-revert-non-file-buffers t
   - icomplete-in-buffer t
   - isearch-lazy-count t
+  - mouse-1-double-click-prefer-symbols t
   - pixel-scroll-precision-mode t
   - recentf-mode t
   - repeat-mode t
