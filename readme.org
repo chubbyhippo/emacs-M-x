@@ -21,6 +21,7 @@
   - save-place-mode t
   - savehist-mode t
   - select-active-regions nil (fix copy/paste on wsl only)
+  - set-mark-command-repeat-pop t
   - use-short-answers t
   - which-key-mode t
   - windmove-default-keybindings '([ignore] shift)
