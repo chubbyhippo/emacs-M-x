@@ -13,6 +13,7 @@
   - global-completion-preview-mode t
   - icomplete-in-buffer t
   - isearch-lazy-count t
+  - major-mode-remap-alist '((java-mode . java-ts-mode))
   - mouse-1-double-click-prefer-symbols t
   - pixel-scroll-precision-mode t
   - recentf-mode t
