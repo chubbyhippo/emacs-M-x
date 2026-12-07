@@ -24,6 +24,7 @@
   - set-mark-command-repeat-pop t
   - speedbar-prefer-window t
   - speedbar-show-unknown-files t
+  - speedbar-use-images nil
   - use-short-answers t
   - which-key-mode t
   - windmove-default-keybindings '([ignore] shift)
