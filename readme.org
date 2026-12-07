@@ -23,6 +23,7 @@
   - select-active-regions nil (fix copy/paste on wsl only)
   - set-mark-command-repeat-pop t
   - speedbar-prefer-window t
+  - speedbar-show-unknown-files t
   - use-short-answers t
   - which-key-mode t
   - windmove-default-keybindings '([ignore] shift)
