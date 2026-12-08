@@ -14,7 +14,8 @@
   - icomplete-in-buffer t
   - isearch-lazy-count t
   - major-mode-remap-alist
-    '((java-mode . java-ts-mode) (python-mode . python-ts-mode))
+   '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
+     (java-mode . java-ts-mode) (python-mode . python-ts-mode))
   - mouse-1-double-click-prefer-symbols t
   - pixel-scroll-precision-mode t
   - recentf-mode t
