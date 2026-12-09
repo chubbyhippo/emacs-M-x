@@ -2,7 +2,7 @@
 
 - M-x customize
   - context-menu-mode t
-  - completion-preview-minimum-symbol-length 2
+  - completion-preview-minimum-symbol-length 1
   - delete-selection-mode t
   - display-line-numbers 'relative
   - electric-pair-delete-adjacent-pairs t
