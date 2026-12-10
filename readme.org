@@ -3,6 +3,7 @@
 - M-x customize
   - backup-directory-alist '(("." . "~/.emacs.d/backups"))
   - column-number-mode t
+  - completion-eager-display t
   - context-menu-mode t
   - completion-preview-minimum-symbol-length 1
   - delete-selection-mode t
