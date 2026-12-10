@@ -1,6 +1,7 @@
 * M-x lists
 
 - M-x customize
+  - backup-directory-alist '(("." . "~/.emacs.d/backups"))
   - context-menu-mode t
   - completion-preview-minimum-symbol-length 1
   - delete-selection-mode t
