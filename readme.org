@@ -7,7 +7,6 @@
   - context-menu-mode t
   - completion-eager-update t
   - completion-preview-ignore-case t
-  - 
   - completion-preview-minimum-symbol-length 1
   - delete-selection-mode t
   - display-line-numbers 'relative
