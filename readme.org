@@ -8,6 +8,7 @@
   - completion-eager-update t
   - completion-preview-ignore-case t
   - completion-preview-minimum-symbol-length 1
+  - completion-show-help nil
   - delete-selection-mode t
   - display-line-numbers 'relative
   - electric-pair-delete-adjacent-pairs t
