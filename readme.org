@@ -11,6 +11,7 @@
   - completion-show-help nil
   - completion-styles '(basic substring flex initials partial-completion)
   - completions-detailed t
+  - completions-format 'vertical
   - delete-selection-mode t
   - display-line-numbers 'relative
   - electric-pair-delete-adjacent-pairs t
