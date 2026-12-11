@@ -8,8 +8,9 @@
   - completion-eager-update t
   - completion-preview-ignore-case t
   - completion-preview-minimum-symbol-length 1
-  - completion-styles '(basic substring flex initials partial-completion)
   - completion-show-help nil
+  - completion-styles '(basic substring flex initials partial-completion)
+  - completions-detailed t
   - delete-selection-mode t
   - display-line-numbers 'relative
   - electric-pair-delete-adjacent-pairs t
