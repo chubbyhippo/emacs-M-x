@@ -13,6 +13,7 @@
   - completions-detailed t
   - completions-format 'vertical
   - completions-max-height 8
+  - completions-sort 'historical
   - delete-selection-mode t
   - display-line-numbers 'relative
   - electric-pair-delete-adjacent-pairs t
