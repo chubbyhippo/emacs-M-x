@@ -18,6 +18,7 @@
   - delete-selection-mode t
   - display-line-numbers t
   - ediff-split-window-function 'split-window-horizontally
+  - ediff-window-setup-function 'ediff-setup-windows-plain
   - electric-pair-delete-adjacent-pairs t
   - electric-pair-mode t
   - global-auto-revert-mode t
