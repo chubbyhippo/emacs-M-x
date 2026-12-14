@@ -16,7 +16,7 @@
   - completions-sort 'historical
   - context-menu-mode t
   - delete-selection-mode t
-  - display-line-numbers 'relative
+  - display-line-numbers t
   - electric-pair-delete-adjacent-pairs t
   - electric-pair-mode t
   - global-auto-revert-mode t
