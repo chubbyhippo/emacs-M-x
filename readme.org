@@ -17,6 +17,7 @@
   - context-menu-mode t
   - delete-selection-mode t
   - display-line-numbers t
+  - duplicate-line-final-position -1
   - ediff-split-window-function 'split-window-horizontally
   - ediff-window-setup-function 'ediff-setup-windows-plain
   - electric-pair-delete-adjacent-pairs t
