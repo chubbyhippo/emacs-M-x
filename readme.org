@@ -3,6 +3,7 @@
 - M-x customize
   - backup-by-copying t
   - backup-directory-alist '(("." . "~/.emacs.d/backups"))
+  - before-save-hook '((lambda nil (setq buffer-backed-up nil)))
   - column-number-mode t
   - completion-eager-display t
   - context-menu-mode t
