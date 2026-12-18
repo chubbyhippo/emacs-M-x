@@ -16,7 +16,7 @@
   - completions-sort 'historical
   - context-menu-mode t
   - delete-selection-mode t
-  - display-line-numbers t
+  - display-line-numbers 'visual
   - duplicate-line-final-position -1
   - duplicate-region-final-position -1
   - ediff-split-window-function 'split-window-horizontally
