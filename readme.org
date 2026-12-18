@@ -33,6 +33,7 @@
   - isearch-allow-scroll 'unlimited
   - isearch-allow-motion t
   - isearch-lazy-count t
+  - kept-new-versions 100
   - major-mode-remap-alist
    '((c++-mode . c++-ts-mode) (c-mode . c-ts-mode)
      (java-mode . java-ts-mode) (python-mode . python-ts-mode))
