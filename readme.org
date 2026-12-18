@@ -53,6 +53,7 @@
   - tab-always-indent 'complete
   - tool-bar-mode nil
   - use-short-answers t
+  - vc-make-backup-files t
   - which-key-mode t
   - windmove-default-keybindings '([ignore] shift)
   - windmove-mode t
