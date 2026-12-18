@@ -1,6 +1,7 @@
 * M-x lists
 
 - M-x customize
+  - backup-by-copying t
   - backup-directory-alist '(("." . "~/.emacs.d/backups"))
   - column-number-mode t
   - completion-eager-display t
