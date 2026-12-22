@@ -59,6 +59,7 @@
   - windmove-default-keybindings '([ignore] shift)
   - windmove-mode t
   - windmove-swap-states-default-keybindings '([ignore] control shift)
+  - xterm-mouse-mode t
 - M-x customize-face
 - M-x describe-variable (C-h v) > customize
   - bookmark-save-flag t
