@@ -29,6 +29,7 @@
   - global-auto-revert-non-file-buffers t
   - global-completion-preview-mode t
   - global-so-long-mode t
+  - global-xref-mouse-mode t
   - isearch-allow-motion t
   - isearch-allow-scroll 'unlimited
   - isearch-allow-motion t
