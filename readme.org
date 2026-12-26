@@ -44,6 +44,7 @@
   - recentf-mode t
   - repeat-mode t
   - ring-bell-function 'ignore
+  - save-interprogram-paste-before-kill t
   - save-place-mode t
   - savehist-mode t
   - select-active-regions nil (fix copy/paste on wsl only)
