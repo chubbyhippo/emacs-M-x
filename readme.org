@@ -63,6 +63,8 @@
   - xterm-mouse-mode t
 - M-x customize-face
 - M-x customize-variable
+  - default-frame-alist
+    
 - M-x describe-variable (C-h v) > customize
   - bookmark-save-flag t
 - M-x menu-set-font
